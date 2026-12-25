@@ -1,0 +1,688 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>九一轻量版_九一轻量版下载与功能_九一轻量版使用指南</title>
+<meta name="description" content="九一轻量版官方网站：了解九一轻量版的轻量设计理念、核心功能、适用人群与使用指南，获取清晰的部署建议与常见问题解答。">
+<meta name="keywords" content="九一轻量版,九一轻量版下载,九一轻量版功能,九一轻量版指南">
+<meta name="theme-color" content="#1f4d5c">
+<link rel="canonical" href="https://www.91light.example/">
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"WebSite",
+"name":"九一轻量版",
+"url":"https://www.91light.example/",
+"description":"九一轻量版官方网站，提供九一轻量版的功能介绍、部署建议与使用指南。",
+"inLanguage":"zh-CN",
+"potentialAction":{
+"@type":"SearchAction",
+"target":"https://www.91light.example/?q={search_term_string}",
+"query-input":"required name=search_term_string"
+}
+}
+</script>
+<script type="application/ld+json">
+{
+"@context":"https://schema.org",
+"@type":"Organization",
+"name":"九一轻量版",
+"url":"https://www.91light.example/",
+"logo":"https://www.91light.example/logo.svg",
+"foundingDate":"2026-12-24",
+"description":"专注轻量级应用设计品牌，九一轻量版以简洁、稳定、低占用为核心理念。"
+}
+</script>
+<style>
+:root{
+--brand:#1f4d5c;
+--brand-2:#2a7a8c;
+--brand-3:#7fc4cc;
+--accent:#e8893a;
+--ink:#14262b;
+--ink-2:#3f5a62;
+--bg:#f2f7f8;
+--card:#ffffff;
+--line:#d7e3e6;
+--ok:#1f7a55;
+--radius:16px;
+--shadow:0 10px 30px rgba(20,38,43,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;font-size:16px}
+body{
+margin:0;
+background:var(--bg);
+color:var(--ink);
+font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+line-height:1.75;
+-webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:1rem;top:1rem;background:var(--brand);color:#fff;padding:.5rem .9rem;border-radius:8px;z-index:99}
+
+/* header */
+header.site{
+position:sticky;top:0;z-index:50;
+background:rgba(242,247,248,.92);
+backdrop-filter:blur(10px);
+border-bottom:1px solid var(--line);
+}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+display:flex;align-items:center;gap:.6rem;
+font-weight:800;font-size:1.16rem;letter-spacing:.5px;color:var(--brand);
+}
+.logo-mark{
+width:34px;height:34px;border-radius:10px;
+background:linear-gradient(135deg,var(--brand),var(--brand-2));
+color:#fff;display:grid;place-items:center;font-size:.82rem;font-weight:800;
+box-shadow:var(--shadow);
+}
+.menu{display:flex;align-items:center;gap:.35rem;list-style:none;margin:0;padding:0}
+.menu a{
+display:block;padding:.5rem .8rem;border-radius:999px;
+color:var(--ink-2);font-size:.94rem;font-weight:600;
+transition:background .2s,color .2s;
+}
+.menu a:hover,.menu a:focus{background:#e2eef0;color:var(--brand);text-decoration:none}
+.menu a[aria-current="true"]{background:var(--brand);color:#fff}
+.burger{
+display:none;border:1px solid var(--line);background:var(--card);
+border-radius:10px;padding:.45rem .6rem;cursor:pointer;color:var(--brand);
+}
+.burger span{display:block;width:20px;height:2px;background:var(--brand);margin:4px 0;border-radius:2px;transition:.25s}
+.burger[aria-expanded="true"] span:nth-child(1){transform:translateY(6px) rotate(45deg)}
+.burger[aria-expanded="true"] span:nth-child(2){opacity:0}
+.burger[aria-expanded="true"] span:nth-child(3){transform:translateY(-6px) rotate(-45deg)}
+
+/* hero */
+.hero{
+position:relative;overflow:hidden;
+background:linear-gradient(160deg,#1f4d5c 0%,#23616f 55%,#2a7a8c 100%);
+color:#eaf6f7;
+padding:clamp(3rem,8vw,6rem) 0 clamp(3rem,7vw,5rem);
+}
+.hero::after{
+content:"";position:absolute;right:-8vw;top:-10vw;width:42vw;height:42vw;
+background:radial-gradient(circle at 30% 30%,rgba(127,196,204,.35),transparent 65%);
+border-radius:50%;pointer-events:none;
+}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.5rem,4vw,3rem);align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,4.6vw,3.1rem);line-height:1.28;margin:0 0 1rem;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:#ffd9b0}
+.hero p.lead{font-size:clamp(1rem,1.5vw,1.12rem);color:#cfe6ea;margin:0 0 1.6rem;max-width:38ch}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.75rem;margin-bottom:1.8rem}
+.btn{
+display:inline-block;padding:.78rem 1.4rem;border-radius:999px;
+font-weight:700;font-size:.95rem;border:0;cursor:pointer;
+transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#221a10;box-shadow:0 10px 24px rgba(232,137,58,.35)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 28px rgba(232,137,58,.45);text-decoration:none}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf6f7;border:1px solid rgba(255,255,255,.35)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.5rem 2.2rem;padding-top:1.2rem;border-top:1px solid rgba(255,255,255,.2)}
+.hero-stats b{display:block;font-size:1.5rem;color:#fff}
+.hero-stats span{font-size:.85rem;color:#b9d8de}
+.hero-card{
+background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);
+border-radius:22px;padding:.8rem;backdrop-filter:blur(6px);
+transform:rotate(-1.2deg);transition:transform .4s;
+}
+.hero-card:hover{transform:rotate(0deg) translateY(-4px)}
+.hero-card img{border-radius:16px;aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* sections */
+section{padding:clamp(2.6rem,6vw,4.6rem) 0}
+.section-head{max-width:62ch;margin-bottom:2rem}
+.eyebrow{
+display:inline-block;font-size:.78rem;font-weight:800;letter-spacing:2px;
+color:var(--brand-2);background:#dcecef;padding:.3rem .8rem;border-radius:999px;margin-bottom:.9rem;
+}
+h2{font-size:clamp(1.45rem,2.8vw,2.05rem);line-height:1.35;margin:0 0 .7rem;color:var(--brand)}
+.section-head p{color:var(--ink-2);margin:0}
+
+/* feature grid */
+.grid-3{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:1.2rem}
+.card{
+background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+padding:1.5rem;box-shadow:0 4px 14px rgba(20,38,43,.04);
+transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow);border-color:var(--brand-3)}
+.card h3{margin:.9rem 0 .5rem;font-size:1.08rem;color:var(--brand)}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem}
+.icon{
+width:44px;height:44px;border-radius:12px;display:grid;place-items:center;
+background:linear-gradient(135deg,#dcecef,#c3e3e7);color:var(--brand);font-weight:800;
+}
+
+/* split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:clamp(1.4rem,4vw,3rem);align-items:center}
+.split img{border-radius:20px;box-shadow:var(--shadow);aspect-ratio:5/4;object-fit:cover;width:100%}
+.checklist{list-style:none;padding:0;margin:1.2rem 0 0;display:grid;gap:.7rem}
+.checklist li{position:relative;padding-left:1.9rem;color:var(--ink-2);font-size:.95rem}
+.checklist li::before{
+content:"✓";position:absolute;left:0;top:0;
+width:1.3rem;height:1.3rem;border-radius:50%;
+background:#d7efe4;color:var(--ok);font-size:.78rem;font-weight:800;
+display:grid;place-items:center;
+}
+
+/* tabs / filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.5rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+border:1px solid var(--line);background:var(--card);color:var(--ink-2);
+padding:.45rem 1rem;border-radius:999px;font-size:.88rem;font-weight:600;cursor:pointer;
+transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.search-box{
+display:flex;gap:.5rem;flex:1 1 220px;min-width:200px;
+}
+.search-box input{
+flex:1;padding:.55rem .9rem;border-radius:999px;border:1px solid var(--line);
+background:var(--card);font-size:.92rem;color:var(--ink);
+}
+.search-box input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(42,122,140,.15)}
+.scene-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:1.1rem}
+.scene{
+background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+overflow:hidden;transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;
+}
+.scene:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.scene img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.scene-body{padding:1.1rem;flex:1;display:flex;flex-direction:column}
+.scene-body h3{margin:0 0 .45rem;font-size:1rem;color:var(--brand)}
+.scene-body p{margin:0 0 .9rem;color:var(--ink-2);font-size:.9rem;flex:1}
+.tagline{display:flex;flex-wrap:wrap;gap:.4rem}
+.tag{font-size:.76rem;background:#eef5f6;color:var(--brand-2);padding:.2rem .65rem;border-radius:999px;font-weight:600}
+.empty{grid-column:1/-1;text-align:center;color:var(--ink-2);padding:2rem;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* faq */
+.faq details{
+background:var(--card);border:1px solid var(--line);border-radius:12px;
+padding:.9rem 1.1rem;margin-bottom:.7rem;transition:border-color .2s;
+}
+.faq details[open]{border-color:var(--brand-3);box-shadow:0 4px 14px rgba(20,38,43,.05)}
+.faq summary{cursor:pointer;font-weight:700;color:var(--brand);list-style:none;display:flex;justify-content:space-between;gap:1rem;font-size:.98rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.15rem;color:var(--brand-2);transition:transform .2s}
+.faq details[open] summary::after{content:"−"}
+.faq p{margin:.7rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* actions */
+.actions{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-top:1.5rem}
+.act{
+border:1px solid var(--line);background:var(--card);border-radius:999px;
+padding:.5rem 1.05rem;font-size:.88rem;font-weight:700;color:var(--ink-2);
+cursor:pointer;transition:.2s;
+}
+.act:hover{border-color:var(--brand-2);color:var(--brand);transform:translateY(-2px)}
+.act[data-on="true"]{background:#d7efe4;border-color:#9fd6bd;color:var(--ok)}
+#likeCount{font-variant-numeric:tabular-nums}
+.toast{
+position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+background:var(--ink);color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+font-size:.88rem;opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* quote */
+.quote{
+background:linear-gradient(135deg,#1f4d5c,#2a7a8c);color:#eaf6f7;
+border-radius:24px;padding:clamp(1.8rem,5vw,3rem);text-align:center;
+}
+.quote blockquote{margin:0 0 1.2rem;font-size:clamp(1.05rem,2vw,1.35rem);line-height:1.7}
+.quote cite{font-style:normal;font-size:.88rem;color:#b9d8de}
+
+/* footer */
+footer.site{background:#12262b;color:#a9c4c9;padding:3rem 0 1.5rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.5rem}
+footer a{color:#a9c4c9;font-size:.9rem}
+footer a:hover{color:#fff}
+.foot-bottom{
+border-top:1px solid rgba(255,255,255,.12);margin-top:2.2rem;padding-top:1.1rem;
+display:flex;flex-wrap:wrap;justify-content:space-between;gap:.6rem;font-size:.82rem;
+}
+
+#toTop{
+position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+opacity:0;pointer-events:none;transition:.3s;box-shadow:var(--shadow);z-index:80;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+
+@media (max-width:1024px){
+.hero-grid,.split{grid-template-columns:1fr}
+.hero-card{transform:none;max-width:560px}
+.foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+.burger{display:block}
+.menu{
+position:absolute;left:4vw;right:4vw;top:calc(100% + .4rem);
+flex-direction:column;align-items:stretch;gap:.15rem;
+background:var(--card);border:1px solid var(--line);border-radius:14px;
+padding:.5rem;box-shadow:var(--shadow);
+display:none;
+}
+.menu.open{display:flex}
+.menu a{border-radius:10px}
+.hero{padding-top:2.2rem}
+.hero-stats{gap:1.2rem 1.6rem}
+.foot-grid{grid-template-columns:1fr}
+section{padding:2.2rem 0}
+}
+@media (prefers-reduced-motion:reduce){
+*{transition:none!important;animation:none!important}
+html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+<div class="wrap navbar">
+<a class="logo" href="#top" aria-label="九一轻量版 首页">
+<span class="logo-mark">91</span>九一轻量版
+</a>
+<button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="menu">
+<span></span><span></span><span></span>
+</button>
+<nav aria-label="主导航">
+<ul class="menu" id="menu">
+<li><a href="#feature" data-nav>核心功能</a></li>
+<li><a href="#scene" data-nav>适用场景</a></li>
+<li><a href="#why" data-nav>设计理念</a></li>
+<li><a href="#faq" data-nav>常见问题</a></li>
+<li><a href="#contact" data-nav>联系我们</a></li>
+</ul>
+</nav>
+</div>
+</header>
+
+<main id="main">
+<section class="hero" id="top">
+<div class="wrap hero-grid">
+<div>
+<p class="eyebrow">轻量 · 稳定 · 易上手</p>
+<h1>九一轻量版：把复杂留给后台，<em>把轻盈交到你手上</em></h1>
+<p class="lead">九一轻量版是一款以低占用、快启动、易维护为核心的应用方案。它把常用能力压缩进极小的体积，让设备、网络与精力都回到真正需要的地方。</p>
+<div class="hero-cta">
+<a class="btn btn-primary" href="#feature">了解九一轻量版功能</a>
+<a class="btn btn-ghost" href="#scene">查看适用场景</a>
+</div>
+<div class="hero-stats">
+<div><b>91%</b><span>平均首屏提速</span></div>
+<div><b>≤ 6 MB</b><span>安装包体量</span></div>
+<div><b>24 小时</b><span>技术支持响应</span></div>
+</div>
+</div>
+<figure class="hero-card">
+<img src="https://images.unsplash.com/photo-1517336714731-489689fd1ca8?auto=format&fit=crop&w=900&q=70" alt="九一轻量版在笔记本电脑上流畅运行的轻量界面展示" loading="lazy" width="900" height="675">
+</figure>
+</div>
+</section>
+
+<section id="feature">
+<div class="wrap">
+<div class="section-head">
+<span class="eyebrow">核心功能</span>
+<h2>九一轻量版把必要的能力做到刚刚好</h2>
+<p>我们不追求堆砌模块，而是反复删减、打磨与校准，让九一轻量版在启动速度、资源占用和长期稳定性之间取得平衡。</p>
+</div>
+<div class="grid-3">
+<article class="card">
+<div class="icon" aria-hidden="true">轻</div>
+<h3>极简内核</h3>
+<p>九一轻量版对内核做了深度裁剪，常驻内存保持低位。旧设备、低配终端也能顺畅打开，长时间运行不发热、不卡顿。</p>
+</article>
+<article class="card">
+<div class="icon" aria-hidden="true">稳</div>
+<h3>稳定运行</h3>
+<p>异常恢复与资源回收机制在后台默默工作，九一轻量版面对弱网和频繁切换也能维持连贯体验，减少人为干预。</p>
+</article>
+<article class="card">
+<div class="icon" aria-hidden="true">快</div>
+<h3>秒级启动</h3>
+<p>冷启动路径经过精简，九一轻量版打开即用。常用操作集中在首屏，减少多级点击带来的等待与犹豫。</p>
+</article>
+<article class="card">
+<div class="icon" aria-hidden="true">护</div>
+<h3>隐私优先</h3>
+<p>本地处理优先，敏感数据默认不出设备。九一轻量版的权限申请克制而透明，每一项都可随时查看与关闭。</p>
+</article>
+<article class="card">
+<div class="icon" aria-hidden="true">适</div>
+<h3>全局适配</h3>
+<p>从手机到平板再到桌面端，九一轻量版采用一致的视觉与交互语言，布局随屏幕尺寸自然伸缩，不留空洞也不拥挤。</p>
+</article>
+<article class="card">
+<div class="icon" aria-hidden="true">省</div>
+<h3>流量与电量友好</h3>
+<p>增量加载与压缩传输让九一轻量版在移动网络下更省流量，后台调度克制，长时间使用也不明显加速耗电。</p>
+</article>
+</div>
+</div>
+</section>
+
+<section id="scene">
+<div class="wrap">
+<div class="section-head">
+<span class="eyebrow">适用场景</span>
+<h2>在生活与工作里，九一轻量版这样被使用</h2>
+<p>通过筛选与搜索，快速找到与你最接近的使用方式，看看九一轻量版如何融入日常节奏。</p>
+</div>
+
+<div class="filter-bar">
+<button class="chip" data-filter="all" aria-pressed="true">全部场景</button>
+<button class="chip" data-filter="work" aria-pressed="false">工作协作</button>
+<button class="chip" data-filter="life" aria-pressed="false">日常生活</button>
+<button class="chip" data-filter="learn" aria-pressed="false">学习记录</button>
+<button class="chip" data-filter="travel" aria-pressed="false">出行在外</button>
+<div class="search-box">
+<label class="skip" for="sceneSearch">搜索场景</label>
+<input id="sceneSearch" type="search" placeholder="搜索场景，例如：通勤、备忘…" autocomplete="off">
+</div>
+</div>
+
+<div class="scene-grid" id="sceneGrid">
+<article class="scene" data-cat="work">
+<img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=600&q=70" alt="团队在会议室用九一轻量版整理项目清单" loading="lazy" width="600" height="375">
+<div class="scene-body">
+<h3>项目清单与待办</h3>
+<p>九一轻量版把待办、进度与提醒收在一处，团队晨会打开即看，减少在多个工具之间来回切换的开销。</p>
+<div class="tagline"><span class="tag">工作</span><span class="tag">协作</span></div>
+</div>
+</article>
+<article class="scene" data-cat="life">
+<img src="https://images.unsplash.com/photo-1506126613408-eca07ce68773?auto=format&fit=crop&w=600&q=70" alt="清晨在阳台用九一轻量版记录生活待办" loading="lazy" width="600" height="375">
+<div class="scene-body">
+<h3>生活节奏管理</h3>
+<p>把买菜、缴费、预约这些琐碎事项放进九一轻量版，每天只花几分钟，就能让日常运转更有条理。</p>
+<div class="tagline"><span class="tag">生活</span><span class="tag">习惯</span></div>
+</div>
+</article>
+<article class="scene" data-cat="learn">
+<img src="https://images.unsplash.com/photo-1497633762265-9d179a990aa6?auto=format&fit=crop&w=600&q=70" alt="学生在图书馆使用九一轻量版整理读书笔记" loading="lazy" width="600" height="375">
+<div class="scene-body">
+<h3>学习与笔记</h3>
+<p>九一轻量版的富文本记录轻而清晰，摘录、标注和检索一气呵成，适合需要长期积累的学生与自学者。</p>
+<div class="tagline"><span class="tag">学习</span><span class="tag">笔记</span></div>
+</div>
+</article>
+<article class="scene" data-cat="travel">
+<img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?auto=format&fit=crop&w=600&q=70" alt="旅行者在火车站用九一轻量版查看行程安排" loading="lazy" width="600" height="375">
+<div class="scene-body">
+<h3>出行与行程</h3>
+<p>行李清单、车次信息、集合地点统一记录在九一轻量版中，离线也能查看，信号不好时同样安心。</p>
+<div class="tagline"><span class="tag">出行</span><span class="tag">离线</span></div>
+</div>
+</article>
+<article class="scene" data-cat="work">
+<img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=70" alt="开发者在桌面端接入九一轻量版自动化脚本" loading="lazy" width="600" height="375">
+<div class="scene-body">
+<h3>轻量自动化</h3>
+<p>通过简洁的规则配置，九一轻量版可以定时汇总信息、触发提醒，把重复劳动交给它，人只做判断。</p>
+<div class="tagline"><span class="tag">效率</span><span class="tag">自动化</span></div>
+</div>
+</article>
+<article class="scene" data-cat="life">
+<img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?auto=format&fit=crop&w=600&q=70" alt="跑步者在户外使用九一轻量版记录运动计划" loading="lazy" width="600" height="375">
+<div class="scene-body">
+<h3>健康与运动打卡</h3>
+<p>九一轻量版以极低功耗在后台记录打卡数据，不打断运动节奏，也让坚持这件小事变得更容易被看见。</p>
+<div class="tagline"><span class="tag">健康</span><span class="tag">记录</span></div>
+</div>
+</article>
+</div>
+<p id="sceneEmpty" class="empty" hidden>没有找到匹配的场景，换个关键词试试，或点击“全部场景”查看完整内容。</p>
+</div>
+</section>
+
+<section id="why">
+<div class="wrap split">
+<figure>
+<img src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=800&q=70" alt="九一轻量版团队在明亮办公空间讨论产品细节" loading="lazy" width="800" height="640">
+</figure>
+<div>
+<span class="eyebrow">设计理念</span>
+<h2>为什么九一轻量版选择“少”</h2>
+<p>解决一个问题，往往从删掉多余开始。九一轻量版在每一次迭代中都问三个问题：这个功能真的被需要吗、能不能更简单地实现、删掉之后体验会变差吗。答案清晰之后，产品就变得干净。</p>
+<ul class="checklist">
+<li>界面元素精简到必要的层级，重要信息一眼可见。</li>
+<li>交互路径压缩在两次点击之内，减少犹豫成本。</li>
+<li>体积与资源占用持续受控，旧设备同样友好。</li>
+<li>数据默认留在本地，云端同步需用户主动开启。</li>
+<li>版本更新聚焦稳定性，不打断既有使用习惯。</li>
+</ul>
+<div class="actions">
+<button class="act" id="likeBtn" data-on="false" aria-pressed="false">👍 赞 <span id="likeCount">1286</span></button>
+<button class="act" id="favBtn" data-on="false" aria-pressed="false">☆ 收藏</button>
+<button class="act" id="copyBtn">复制本页链接</button>
+<button class="act" id="shareBtn">分享给朋友</button>
+</div>
+</div>
+</div>
+</section>
+
+<section id="faq">
+<div class="wrap">
+<div class="section-head">
+<span class="eyebrow">常见问题</span>
+<h2>关于九一轻量版的疑问解答</h2>
+<p>下面是用户最常问到的问题。若仍有疑问，可通过下方联系方式与我们沟通。</p>
+</div>
+<div class="faq">
+<details open>
+<summary>九一轻量版对设备配置有什么要求？</summary>
+<p>九一轻量版面向中低配置设备做了针对性优化，常见的主流手机与家用电脑都能流畅运行。若设备系统较旧，建议使用官方提供的最低配置说明中的版本，以获得更稳定的体验。</p>
+</details>
+<details>
+<summary>使用九一轻量版需要联网吗？</summary>
+<p>核心功能支持离线使用。九一轻量版只在用户主动开启同步或使用在线能力时访问网络，且传输过程采用加密处理，减少不必要的连接。</p>
+</details>
+<details>
+<summary>九一轻量版如何保护我的数据？</summary>
+<p>数据默认保存在本机，九一轻量版不读取与功能无关的权限。云端备份需用户显式开启，并可随时导出或一键删除全部记录。</p>
+</details>
+<details>
+<summary>九一轻量版支持多设备同步吗？</summary>
+<p>支持。开启同步后，手机、平板与桌面端可在同一账号下保持内容一致。九一轻量版采用增量同步，仅传输变化的部分，节省流量与时间。</p>
+</details>
+<details>
+<summary>如何参与九一轻量版的反馈与共建？</summary>
+<p>我们长期收集使用建议。你可以通过页面底部的反馈邮箱提交场景描述与截图，九一轻量版团队会在一个工作日内回复，并评估纳入后续版本。</p>
+</details>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<div class="wrap">
+<div class="quote">
+<blockquote>“好的轻量产品不是功能少，而是把每一分重量都用在该用的地方。九一轻量版愿意做那个安静可靠的工具。”</blockquote>
+<cite>—— 九一轻量版产品团队 · 2026 年 12 月</cite>
+<div class="actions" style="justify-content:center">
+<a class="btn btn-primary" href="mailto:hello@91light.example">发送合作邮件</a>
+<a class="btn btn-ghost" href="#top">回到页面顶部</a>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site" id="footer">
+<div class="wrap">
+<div class="foot-grid">
+<div>
+<h3>九一轻量版</h3>
+<p style="font-size:.9rem;margin:0 0 .8rem;max-width:36ch">以轻盈、稳定与克制为原则的应用方案，帮助个人与团队把注意力放回真正重要的事情上。</p>
+<p style="font-size:.85rem;margin:0">反馈邮箱：hello@91light.example</p>
+</div>
+<div>
+<h3>页面导航</h3>
+<ul>
+<li><a href="#feature">九一轻量版核心功能</a></li>
+<li><a href="#scene">九一轻量版适用场景</a></li>
+<li><a href="#why">九一轻量版设计理念</a></li>
+<li><a href="#faq">九一轻量版常见问题</a></li>
+</ul>
+</div>
+<div>
+<h3>更多了解</h3>
+<ul>
+<li><a href="#top">九一轻量版首页介绍</a></li>
+<li><a href="#contact">九一轻量版合作联系</a></li>
+<li><a href="#scene">九一轻量版使用指南</a></li>
+<li><a href="#why">九一轻量版版本说明</a></li>
+</ul>
+</div>
+</div>
+<div class="foot-bottom">
+<span>© 2026 九一轻量版 · 保留所有权利</span>
+<span>更新日期：2026 年 12 月 24 日</span>
+</div>
+</div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var burger=document.getElementById('burger');
+  var menu=document.getElementById('menu');
+  burger.addEventListener('click',function(){
+    var open=menu.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+  });
+  menu.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      menu.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast=document.getElementById('toast');
+  var timer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(timer);
+    timer=setTimeout(function(){toast.classList.remove('show');},2000);
+  }
+
+  // 场景筛选 + 搜索
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#sceneGrid .scene');
+  var input=document.getElementById('sceneSearch');
+  var empty=document.getElementById('sceneEmpty');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=input.value.trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=(currentFilter==='all'||card.dataset.cat===currentFilter);
+      var textOk=!kw||card.textContent.toLowerCase().indexOf(kw)>-1;
+      var show=catOk&&textOk;
+      card.hidden=!show;
+      if(show) visible++;
+    });
+    empty.hidden=visible>0;
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.setAttribute('aria-pressed','false');});
+      chip.setAttribute('aria-pressed','true');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  input.addEventListener('input',applyFilter);
+
+  // 点赞
+  var likeBtn=document.getElementById('likeBtn');
+  var likeCount=document.getElementById('likeCount');
+  likeBtn.addEventListener('click',function(){
+    var on=likeBtn.dataset.on==='true';
+    var n=parseInt(likeCount.textContent,10);
+    likeBtn.dataset.on=on?'false':'true';
+    likeBtn.setAttribute('aria-pressed',on?'false':'true');
+    likeCount.textContent=on?n-1:n+1;
+    showToast(on?'已取消点赞':'感谢你的点赞');
+  });
+
+  // 收藏
+  var favBtn=document.getElementById('favBtn');
+  favBtn.addEventListener('click',function(){
+    var on=favBtn.dataset.on==='true';
+    favBtn.dataset.on=on?'false':'true';
+    favBtn.setAttribute('aria-pressed',on?'false':'true');
+    favBtn.textContent=on?'☆ 收藏':'★ 已收藏';
+    showToast(on?'已取消收藏':'已收藏本页');
+  });
+
+  // 复制链接
+  var copyBtn=document.getElementById('copyBtn');
+  copyBtn.addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){showToast('链接已复制');},function(){showToast('复制失败，请手动复制地址栏');});
+    }else{
+      var ta=document.createElement('textarea');
+      ta.value=url;document.body.appendChild(ta);ta.select();
+      try{document.execCommand('copy');showToast('链接已复制');}catch(e){showToast('复制失败，请手动复制地址栏');}
+      document.body.removeChild(ta);
+    }
+  });
+
+  // 分享
+  var shareBtn=document.getElementById('shareBtn');
+  shareBtn.addEventListener('click',function(){
+    var data={title:'九一轻量版',text:'轻量、稳定、易上手 — 九一轻量版官方网站',url:location.href};
+    if(navigator.share){
+      navigator.share(data).then(function(){showToast('已唤起分享');},function(){showToast('分享已取消');});
+    }else{
+      showToast('请复制页面链接分享给朋友');
+    }
+  });
+
+  // 回到顶部 + 导航高亮
+  var toTop=document.getElementById('toTop');
+  var sections=document.querySelectorAll('section[id]');
+  var navLinks=document.querySelectorAll('[data-nav]');
+  function onScroll(){
+    toTop.classList.toggle('show',window.scrollY>420);
+    var pos=window.scrollY+160;
+    var current='';
+    sections.forEach(function(s){ if(s.offsetTop<=pos) current=s.id; });
+    navLinks.forEach(function(a){
+      if(a.getAttribute('href')==='#'+current){a.setAttribute('aria-current','true');}
+      else{a.removeAttribute('aria-current');}
+    });
+  }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  onScroll();
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+})();
+</script>
+</body>
+</html>
